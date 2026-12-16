@@ -23,7 +23,7 @@
 
 - Validate stored data
 
-## How to use 
+## How to install
 
 1. Download or clone the StudyFlow repository from GitHub.
 
@@ -32,6 +32,22 @@
 3. Open a terminal.
 
 4. Run: 'python main.py'
+
+   *Or*
+
+Install StudyFlow using pip:
+
+```bash
+pip install studyflow-cli
+```
+
+Launch StudyFlow:
+
+```bash
+studyflow
+```
+
+**Package:** https://pypi.org/project/studyflow-cli/
 
 *Develop by a Grade 10 Student from Philippines*
 *StudyFlow is an ongoing personal project. I'm building it while learning programming, improving my engineering skills, and exploring new technologies.*
