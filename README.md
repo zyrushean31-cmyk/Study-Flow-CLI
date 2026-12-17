@@ -1,4 +1,5 @@
 # STUDYFLOW CLI
+![StudyFlow CLI Demo](studyflow.png)
 **This is a student productivity and study management that will help all of us as student**
 
 *I only use Python because its just a CLI but im upgrading this using sqlite,css,html and other languages*
