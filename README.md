@@ -52,9 +52,13 @@ studyflow
 **Package:** https://pypi.org/project/studyflow-cli/
 
 *Develop by a Grade 10 Student from Philippines*
+
 *StudyFlow is an ongoing personal project. I'm building it while learning programming, improving my engineering skills, and exploring new technologies.*
+
 *If you wanted to contribute feel free to dm me,happy coding and hacking*
+
 *No AI usage with this Project*
+
 *Feel free to explore the source code, try StudyFlow, and share feedback.*
 
 
